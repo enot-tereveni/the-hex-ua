@@ -4,7 +4,7 @@
 
 Шестеро персонажів із різних ігор сидять у таверні, і один із них замислив убивство. Від автора Inscryption.
 
-## [Завантажити 1.3](https://github.com/enot-tereveni/the-hex-ua/releases/latest/download/UA_the_hex.zip) (353 КБ)
+## [Завантажити 1.4](https://github.com/enot-tereveni/the-hex-ua/releases/latest/download/UA_the_hex.zip) (4,7 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/the-hex.html).
 
@@ -19,6 +19,8 @@
 1. Закрийте гру й розпакуйте весь архів у будь-яку теку.
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. У грі: Options → Language → Українська. Це окрема мова.
+
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
 
 Прибрати переклад: `Uninstall_UA.bat`.
 
