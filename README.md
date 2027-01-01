@@ -1,8 +1,10 @@
 # Українізатор The Hex
 
+![The Hex](https://necro-raccoon.github.io/img/the-hex-wide.jpg)
+
 Шестеро персонажів із різних ігор сидять у таверні, і один із них замислив убивство. Від автора Inscryption.
 
-## [Завантажити 1.3](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/the-hex-1.3/UA_the_hex_1.3.zip) (353 КБ)
+## [Завантажити 1.3](https://github.com/enot-tereveni/the-hex-ua/releases/latest/download/UA_the_hex.zip) (353 КБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/the-hex.html).
 
